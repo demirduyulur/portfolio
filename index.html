@@ -66,9 +66,19 @@ section { scroll-margin-top: 72px; }
 .gel.clear { border-color: #8f9399; color: #222; background: linear-gradient(#e9ebee, #d9dce0 45%, #f0f1f3 75%, #fff); }
 
 /* Hero */
-.hero { padding: 76px 0 44px; text-align: center; }
-.hero h1 { font-size: clamp(46px, 9vw, 84px); }
-.hero p { margin: 14px auto 0; color: var(--soft); font-size: 17px; }
+.brand { padding: 30px 0 34px; text-align: center; color: var(--soft); font-size: 15px; }
+.brand p { margin: 0; }
+.brand b { margin-right: 8px; color: #222; font-size: 17px; }
+.star { text-align: center; }
+.star h1 { margin: 0; font-size: clamp(64px, 15vw, 148px); line-height: 1; }
+.star .new { margin: 0 0 6px; color: #1a5fc4; font-weight: 700; font-size: 17px; }
+.star .line { margin: 12px auto 30px; color: var(--soft); font-size: clamp(18px, 2.6vw, 23px); }
+.star .window { text-align: left; }
+.star .screen, .star .screen img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; }
+.shots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin: 22px 0 0; padding: 0; list-style: none; }
+.shots li { overflow: hidden; border: 1px solid #b9bec6; border-radius: 9px; background: #fff; box-shadow: 0 2px 6px rgba(0, 0, 0, .14); }
+.shots img { display: block; width: 100%; height: auto; }
+.shots span { display: block; padding: 10px 12px 12px; font-size: 13px; line-height: 1.4; }
 
 /* Window */
 .window {
@@ -129,7 +139,7 @@ footer { margin-top: 64px; padding-top: 16px; border-top: 1px solid var(--line);
 
 @media (max-width: 680px) {
   .tabs a { padding: 10px 15px; }
-  .hero { padding: 56px 0 32px; }
+  .shots { grid-template-columns: 1fr 1fr; }
   .about { flex-direction: column; align-items: flex-start; }
   .tile { flex-basis: 100%; }
 }
@@ -147,13 +157,36 @@ footer { margin-top: 64px; padding-top: 16px; border-top: 1px solid var(--line);
 </nav>
 
 <div class="page">
-  <header class="hero">
-    <h1>NeXTDEV</h1>
-    <p>Games, plugins and music.</p>
-  </header>
+  <header class="brand"><p><b>NeXTDEV</b> Games, plugins and music.</p></header>
 
   <main>
-    <section id="game">
+    <section id="game" class="star">
+      <p class="new">The new game</p>
+      <h1>Brassleaf</h1>
+      <p class="line">A sword, a trumpet and a very heavy cat.</p>
+      <div class="window">
+        <div class="bar">
+          <span class="lights" aria-hidden="true"><i style="--c:#ee5548"></i><i style="--c:#f5b32f"></i><i style="--c:#5dbb3f"></i></span>
+          <b>Brassleaf</b>
+        </div>
+        <div class="screen"><img src="brassleaf/castle.jpg" width="1600" height="900" alt="Pip, a hero in a red coat with a sword, in front of a purple castle"></div>
+        <div class="about">
+          <div>
+            <h2>The valley went silent. Bring the music back.</h2>
+            <p>An open-world adventure in the style of the Nintendo 64. Play songs to change the weather, ride a ram and beat four bosses. Made with Godot.</p>
+          </div>
+        </div>
+      </div>
+      <ul class="shots">
+        <li><img src="brassleaf/jack.jpg" width="960" height="540" loading="lazy" alt="Jack, a huge black and white cat, blocks the village gate"><span>Jack will not move. Find out what he hates.</span></li>
+        <li><img src="brassleaf/trumpet.jpg" width="960" height="540" loading="lazy" alt="Pip plays notes on the trumpet in the village"><span>Three valves, four songs.</span></li>
+        <li><img src="brassleaf/lake.jpg" width="960" height="540" loading="lazy" alt="Pip looks over a lake with lily pads that lead to an island"><span>Seven regions to explore.</span></li>
+        <li><img src="brassleaf/ram.jpg" width="960" height="540" loading="lazy" alt="Pip rides a white ram across a green field"><span>Bramble is faster than walking.</span></li>
+      </ul>
+    </section>
+
+    <section id="district">
+      <div class="head"><h2>Also in the works.</h2></div>
       <div class="window">
         <div class="bar">
           <span class="lights" aria-hidden="true"><i style="--c:#ee5548"></i><i style="--c:#f5b32f"></i><i style="--c:#5dbb3f"></i></span>
